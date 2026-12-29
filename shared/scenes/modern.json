@@ -1,0 +1,317 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "modern",
+  "eraName": "Modern Harbor Plaza",
+  "year": 2026,
+  "description": "The same waterfront block 250 years later: Old Town Hall and the granite quay remain preserved while a glass tower, civic annex, transit canopy, and renovated loft buildings reshape the skyline.",
+  "coordinateSystem": {
+    "mode": "local_tabletop",
+    "unit": "meters",
+    "approximateRealScale": "1:15",
+    "geoOrigin": null
+  },
+  "environment": {
+    "skyTopHex": "#3A72A8",
+    "skyBottomHex": "#DCE8F2",
+    "groundSize": { "width": 18, "depth": 18 },
+    "groundColorHex": "#AEB6BE",
+    "groundStyle": "plaza",
+    "sunColorHex": "#FFF6E8",
+    "sunIntensity": 2.6,
+    "ambientIntensity": 1.05
+  },
+  "structures": [
+    {
+      "id": "water_channel",
+      "name": "Harbor Basin",
+      "category": "infrastructure",
+      "transform": {
+        "position": { "x": 0, "y": -0.33, "z": 6.4 },
+        "rotationY": 0,
+        "scale": { "x": 1, "y": 1, "z": 1 }
+      },
+      "geometry": { "type": "box", "width": 18, "height": 0.36, "depth": 5.2 },
+      "appearance": { "colorHex": "#3C6E86", "materialStyle": "water", "opacity": 0.92 },
+      "assetRef": null,
+      "metadata": {
+        "builtYear": 1700,
+        "note": "Deep-water harbor basin anchoring the southern edge of the square."
+      }
+    },
+    {
+      "id": "harbor_quay",
+      "name": "Granite Quay Wall",
+      "category": "infrastructure",
+      "transform": {
+        "position": { "x": 0, "y": 0, "z": 3.7 },
+        "rotationY": 0,
+        "scale": { "x": 1, "y": 1, "z": 1 }
+      },
+      "geometry": { "type": "box", "width": 18, "height": 0.45, "depth": 0.7 },
+      "appearance": { "colorHex": "#8C877E", "materialStyle": "stone" },
+      "assetRef": {
+        "id": "harbor_quay_v1",
+        "iosUsdz": "assets/harbor_quay.usdz",
+        "webGlb": "assets/harbor_quay.glb",
+        "blenderScript": "tools/blender/scripts/harbor_quay.py"
+      },
+      "metadata": {
+        "builtYear": 1742,
+        "note": "Quarried granite seawall preserved unchanged into the modern waterfront."
+      }
+    },
+    {
+      "id": "old_town_hall",
+      "name": "Old Town Hall",
+      "category": "landmark",
+      "transform": {
+        "position": { "x": -0.4, "y": 0, "z": -3.2 },
+        "rotationY": 0,
+        "scale": { "x": 1, "y": 1, "z": 1 }
+      },
+      "geometry": {
+        "type": "tower_spire",
+        "width": 4.2,
+        "height": 2.4,
+        "depth": 2.6,
+        "roofHeight": 1.65
+      },
+      "appearance": {
+        "colorHex": "#A64B3C",
+        "secondaryColorHex": "#524C48",
+        "materialStyle": "brick"
+      },
+      "assetRef": {
+        "id": "old_town_hall_v1",
+        "iosUsdz": "assets/old_town_hall.usdz",
+        "webGlb": "assets/old_town_hall.glb",
+        "blenderScript": "tools/blender/scripts/old_town_hall.py"
+      },
+      "metadata": {
+        "builtYear": 1751,
+        "note": "Georgian brick civic hall and bell spire—kept intact across both eras."
+      }
+    },
+    {
+      "id": "commons_well",
+      "name": "Square Cistern Base",
+      "category": "landmark",
+      "transform": {
+        "position": { "x": -0.2, "y": 0, "z": 0.7 },
+        "rotationY": 0,
+        "scale": { "x": 1, "y": 1, "z": 1 }
+      },
+      "geometry": { "type": "cylinder", "radius": 0.75, "height": 0.55 },
+      "appearance": { "colorHex": "#9A948A", "materialStyle": "stone" },
+      "assetRef": null,
+      "metadata": {
+        "builtYear": 1760,
+        "note": "Octagonal-style stone base reused as the centerpiece of the modern plaza fountain."
+      }
+    },
+    {
+      "id": "market_row",
+      "name": "Market Row Residences",
+      "category": "building",
+      "transform": {
+        "position": { "x": -5.3, "y": 0, "z": -1.6 },
+        "rotationY": 0,
+        "scale": { "x": 1, "y": 1, "z": 1 }
+      },
+      "geometry": {
+        "type": "box",
+        "width": 3.0,
+        "height": 3.2,
+        "depth": 2.4
+      },
+      "appearance": {
+        "colorHex": "#DDD6CA",
+        "materialStyle": "concrete"
+      },
+      "assetRef": null,
+      "metadata": {
+        "builtYear": 1984,
+        "note": "Original footprint expanded vertically and reclad in limestone-tinted precast concrete."
+      }
+    },
+    {
+      "id": "corner_warehouse",
+      "name": "Harbor Loft Conversion",
+      "category": "building",
+      "transform": {
+        "position": { "x": 4.9, "y": 0, "z": 1.4 },
+        "rotationY": 0,
+        "scale": { "x": 1, "y": 1, "z": 1 }
+      },
+      "geometry": {
+        "type": "gable_building",
+        "width": 3.2,
+        "height": 2.35,
+        "depth": 2.2,
+        "roofHeight": 0.65
+      },
+      "appearance": {
+        "colorHex": "#6B7C8C",
+        "secondaryColorHex": "#343E47",
+        "materialStyle": "metal"
+      },
+      "assetRef": null,
+      "metadata": {
+        "builtYear": 2016,
+        "note": "Adaptive reuse of the former timber warehouse into steel-clad creative lofts."
+      }
+    },
+    {
+      "id": "glass_tower",
+      "name": "Harborview Glass Tower",
+      "category": "building",
+      "transform": {
+        "position": { "x": 5.1, "y": 0, "z": -3.2 },
+        "rotationY": 0,
+        "scale": { "x": 1, "y": 1, "z": 1 }
+      },
+      "geometry": {
+        "type": "box",
+        "width": 3.1,
+        "height": 6.4,
+        "depth": 2.6
+      },
+      "appearance": {
+        "colorHex": "#5B8DB0",
+        "materialStyle": "glass",
+        "opacity": 0.88
+      },
+      "assetRef": {
+        "id": "glass_tower_v1",
+        "iosUsdz": "assets/glass_tower.usdz",
+        "webGlb": "assets/glass_tower.glb",
+        "blenderScript": "tools/blender/scripts/glass_tower.py"
+      },
+      "metadata": {
+        "builtYear": 2021,
+        "note": "Curtain-wall office tower built on the former cooper's workshop lot."
+      }
+    },
+    {
+      "id": "civic_annex",
+      "name": "Civic Museum Annex",
+      "category": "building",
+      "transform": {
+        "position": { "x": -4.6, "y": 0, "z": 1.65 },
+        "rotationY": 0,
+        "scale": { "x": 1, "y": 1, "z": 1 }
+      },
+      "geometry": {
+        "type": "box",
+        "width": 2.9,
+        "height": 1.6,
+        "depth": 1.85
+      },
+      "appearance": {
+        "colorHex": "#CBD5DE",
+        "materialStyle": "glass",
+        "opacity": 0.9
+      },
+      "assetRef": null,
+      "metadata": {
+        "builtYear": 2019,
+        "note": "Low-slung gallery pavilion replacing the old waterfront tavern."
+      }
+    },
+    {
+      "id": "transit_pavilion",
+      "name": "Ferry Transit Canopy",
+      "category": "infrastructure",
+      "transform": {
+        "position": { "x": -1.4, "y": 0, "z": 2.9 },
+        "rotationY": 0,
+        "scale": { "x": 1, "y": 1, "z": 1 }
+      },
+      "geometry": {
+        "type": "cone",
+        "radius": 1.15,
+        "height": 1.4
+      },
+      "appearance": {
+        "colorHex": "#E3E7EB",
+        "materialStyle": "metal"
+      },
+      "assetRef": null,
+      "metadata": {
+        "builtYear": 2023,
+        "note": "Architectural steel canopy guiding commuters toward the harbor ferry."
+      }
+    },
+    {
+      "id": "plaza_sculpture",
+      "name": "Meridian Spire Sculpture",
+      "category": "prop",
+      "transform": {
+        "position": { "x": -0.2, "y": 0.55, "z": 0.7 },
+        "rotationY": 20,
+        "scale": { "x": 1, "y": 1, "z": 1 }
+      },
+      "geometry": {
+        "type": "cone",
+        "radius": 0.34,
+        "height": 1.85
+      },
+      "appearance": {
+        "colorHex": "#B88446",
+        "materialStyle": "metal"
+      },
+      "assetRef": null,
+      "metadata": {
+        "builtYear": 2024,
+        "note": "Bronze vertical accent mounted directly onto the preserved 1760 cistern base."
+      }
+    },
+    {
+      "id": "plaza_tree_west",
+      "name": "Promenade Maple West",
+      "category": "nature",
+      "transform": {
+        "position": { "x": 2.2, "y": 0, "z": 2.0 },
+        "rotationY": 0,
+        "scale": { "x": 0.85, "y": 0.9, "z": 0.85 }
+      },
+      "geometry": { "type": "tree", "radius": 0.7, "height": 2.0 },
+      "appearance": {
+        "colorHex": "#6B5440",
+        "secondaryColorHex": "#5D8755",
+        "materialStyle": "foliage"
+      },
+      "assetRef": null,
+      "metadata": {
+        "builtYear": 2018,
+        "note": "Street tree planted along the redesigned waterfront promenade."
+      }
+    },
+    {
+      "id": "plaza_tree_east",
+      "name": "Promenade Maple East",
+      "category": "nature",
+      "transform": {
+        "position": { "x": 2.8, "y": 0, "z": -0.5 },
+        "rotationY": 0,
+        "scale": { "x": 0.78, "y": 0.82, "z": 0.78 }
+      },
+      "geometry": { "type": "tree", "radius": 0.7, "height": 2.0 },
+      "appearance": {
+        "colorHex": "#6B5440",
+        "secondaryColorHex": "#67915E",
+        "materialStyle": "foliage"
+      },
+      "assetRef": null,
+      "metadata": {
+        "builtYear": 2018,
+        "note": "Part of the modern civic shade grove near the east lawn."
+      }
+    }
+  ],
+  "generationMeta": {
+    "source": "curated_placeholder",
+    "prompt": null,
+    "generator": null
+  }
+}

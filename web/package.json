@@ -1,0 +1,14 @@
+{
+  "name": "builders-atlas-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-build Three.js browser prototype for Builder's Atlas.",
+  "scripts": {
+    "test": "node --test tests/sceneDiff.test.mjs",
+    "serve": "python3 serve.py"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  }
+}

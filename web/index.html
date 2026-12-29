@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Builder's Atlas — interactive 3D historical reconstruction prototype powered by JSON-driven scenes and incremental diff updates."
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#EAE2D6" />
+    <title>Builder's Atlas — 1776 &amp; Modern Prototype</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body data-era="1776">
+    <div id="viewport" aria-label="Interactive 3D historical scene"></div>
+
+    <header class="hud-top">
+      <div class="brand-card">
+        <p class="brand-eyebrow">Builder's Atlas</p>
+        <h1 id="era-title" class="era-title">Colonial Harbor Square</h1>
+        <p id="era-subtitle" class="era-subtitle">Loading scene…</p>
+      </div>
+
+      <button
+        id="diff-pill"
+        class="diff-pill"
+        type="button"
+        aria-expanded="false"
+        aria-controls="diff-drawer"
+      >
+        <span class="diff-pill-label">Scene Diff</span>
+        <span id="diff-pill-text" class="diff-pill-text">Initial load</span>
+      </button>
+    </header>
+
+    <aside id="diff-drawer" class="diff-drawer" hidden aria-label="Scene update diff breakdown">
+      <div class="panel-header">
+        <h2>Incremental Scene Update</h2>
+        <button id="diff-drawer-close" class="icon-close" type="button" aria-label="Close diff panel">×</button>
+      </div>
+      <div id="diff-drawer-body" class="diff-drawer-body"></div>
+    </aside>
+
+    <aside id="inspector-card" class="inspector-card" hidden aria-label="Selected structure details">
+      <div class="panel-header">
+        <div>
+          <span id="inspector-status" class="status-badge">Loaded</span>
+          <h2 id="inspector-title">Structure</h2>
+        </div>
+        <button id="inspector-close" class="icon-close" type="button" aria-label="Close structure inspector">×</button>
+      </div>
+      <p id="inspector-meta" class="inspector-meta"></p>
+      <p id="inspector-note" class="inspector-note"></p>
+      <p id="inspector-asset" class="inspector-asset" hidden></p>
+    </aside>
+
+    <div id="error-banner" class="error-banner" role="alert" hidden></div>
+
+    <nav class="hud-bottom" aria-label="Era and viewport controls">
+      <div id="era-switcher" class="era-switcher" role="group" aria-label="Select historical era"></div>
+      <div class="utility-actions">
+        <button
+          id="toggle-highlight"
+          class="utility-button"
+          type="button"
+          aria-pressed="false"
+          title="Highlight added and updated buildings"
+        >
+          Diff Colors
+        </button>
+        <button
+          id="reset-view"
+          class="utility-button"
+          type="button"
+          title="Reset camera angle"
+        >
+          Reset
+        </button>
+      </div>
+    </nav>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
